@@ -25,3 +25,7 @@ Open `index.html` in a browser to see it.
 | [v2](https://github.com/erpawan-tech/energy-monitor-dashboardv2) | live data over MQTT (WebSocket), online/offline status |
 | [v3](https://github.com/erpawan-tech/energy-monitor-dashboardv3) | same code as v2 (copy) |
 | [v4](https://github.com/erpawan-tech/energy-monitor-dashboardv4) | **current**: offline timeout 30 s, full documentation |
+
+## License
+
+[MIT](LICENSE) (c) 2026 Pawan Singh.
